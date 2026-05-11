@@ -1,0 +1,5 @@
+.pi/
+result
+result-*
+.direnv/
+.envrc
