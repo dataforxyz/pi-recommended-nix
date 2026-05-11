@@ -25,19 +25,17 @@ pi-recommended           # run Pi with the recommended packages
 
 ## Quick start from GitHub
 
-Replace `OWNER/REPO` with the GitHub repository path.
-
 ```bash
 mkdir my-pi-project
 cd my-pi-project
-nix run github:OWNER/REPO#pi-recommended-install
-nix run github:OWNER/REPO#pi-recommended
+nix run github:dataforxyz/pi-recommended-nix#pi-recommended-install
+nix run github:dataforxyz/pi-recommended-nix#pi-recommended
 ```
 
 Or enter the dev shell:
 
 ```bash
-nix develop github:OWNER/REPO
+nix develop github:dataforxyz/pi-recommended-nix
 pi-recommended-install
 pi-recommended
 ```
@@ -49,7 +47,7 @@ This works on NixOS as long as flakes are enabled.
 Temporary per-command flags:
 
 ```bash
-nix --extra-experimental-features 'nix-command flakes' develop github:OWNER/REPO
+nix --extra-experimental-features 'nix-command flakes' develop github:dataforxyz/pi-recommended-nix
 ```
 
 Permanent `/etc/nixos/configuration.nix` setting:
